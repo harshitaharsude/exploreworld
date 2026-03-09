@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreWorld - Contact Us</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">ExploreWorld</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form">
+    <h2>Contact Us</h2>
+
+    <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required />
+  
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required />
+      
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" required />
+
+        <label for="destination">Preferred Destination</label>
+        <select id="destination" required>
+          <option value="">Select Destination</option>
+          <option>Paris</option>
+          <option>Maldives</option>
+          <option>Bali</option>
+          <option>Tokyo</option>
+          <option>Dubai</option>
+          <option>New York</option>
+        </select>
+
+        <label>Preferred Travel Month</label>
+        <div class="radio-group">
+          <input type="radio" name="month" id="june" value="June" required>
+          <label for="june">June</label>
+
+          <input type="radio" name="month" id="july" value="July">
+          <label for="july">July</label>
+
+          <input type="radio" name="month" id="august" value="August">
+          <label for="august">August</label>
+      
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter">
+          <label for="newsletter">Subscribe to our newsletter</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="comments">Your Message</label>
+        <textarea id="comments" rows="4"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label></label>
+        <button type="submit" class="btn-primary">BOOK</button>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq">
+    <h3>Frequently Asked Questions</h3>
+
+    <details>
+      <summary>Is my booking refundable?</summary>
+      <p>Yes, 100% refund if canceled 7 days before travel.</p>
+    </details>
+
+    <details>
+      <summary>Are flights included in the package?</summary>
+      <p>Yes, most packages include round-trip flights from major cities.</p>
+    </details>
+
+    <details>
+      <summary>Can I customize my travel plan?</summary>
+      <p>Absolutely! You can request custom dates, hotels, and activities.</p>
+    </details>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>ExploreWorld &copy; 2026</p>
+  </footer>
+
+</body>
+</html>
